@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft 2D</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <canvas id="game" width="1200" height="600"></canvas>
+    <div class="hud">
+        <div class="hotbar">
+            <button id="inventorySlot" class="slot slot-main" type="button" aria-label="Inventory">
+                <span id="inventoryCount" class="inventory-count">0</span>
+            </button>
+            <div class="slot-group">
+
+                <button class="slot tool-btn" data-tool="shovel" type="button" aria-label="Shovel">
+                    <img src="shovel.png" alt="shovel" />
+                </button>
+                <button class="slot tool-btn" data-tool="axe" type="button" aria-label="Axe">
+                    <img src="axe.png" alt="axe" />
+                </button>
+                <button class="slot tool-btn" data-tool="pickaxe" type="button" aria-label="Pickaxe">
+                    <img src="pickaxe.png" alt="pickaxe" />
+                </button>
+            </div>
+        </div>
+        <button id="resetBtn" class="reset-btn">Reset Game</button>
+    </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
